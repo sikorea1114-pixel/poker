@@ -25,7 +25,7 @@ html{background:radial-gradient(ellipse at 50% 0%,#1f7a52 0%,#115238 45%,#082a1c
 html,body{margin:0;min-height:100%}
 body{min-height:100vh;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",Arial,sans-serif;background:transparent}
 .page{min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.4vh,16px);padding:clamp(8px,1.6vh,18px) clamp(10px,2vw,28px)}
-.hero{position:relative;width:min(100%,1100px,100vh);container-type:inline-size;border-radius:24px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 6px 24px #00000066;background:#0a2e20;flex:none}
+.hero{position:relative;width:min(100%,900px,74vh);container-type:inline-size;border-radius:24px;overflow:hidden;border:3px solid var(--gold);box-shadow:0 6px 24px #00000066;background:#0a2e20;flex:none}
 .hero .rib{display:flex;align-items:center;justify-content:center;gap:2.2cqw;padding:1.6cqw 2cqw 0;white-space:nowrap}
 .hero .rib b{font-weight:900;font-size:4.6cqw;line-height:1.2;letter-spacing:.08em;color:#5a3a00;background:linear-gradient(180deg,#fff0b0,#f2c14e 55%,#e0a526);padding:.05em .7em;border-radius:.28em;box-shadow:0 .35cqw 0 #a87412,0 1cqw 2cqw #0008}
 .hero .rib i{font-style:normal;font-weight:900;font-size:5.6cqw;line-height:1.1;color:#fff3c4;text-shadow:0 .4cqw 0 #a87412,0 1cqw 2cqw #000a}
@@ -38,20 +38,20 @@ body{min-height:100vh;color:var(--ink);font-family:-apple-system,BlinkMacSystemF
 .pc span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5.6cqw}
 .hero .pic img{display:block;width:100%;aspect-ratio:1199/175;object-fit:fill;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%)}
 .card{flex:1;width:min(100%,1100px);background:linear-gradient(180deg,#fffdf3,var(--cream));border:3px solid var(--gold);outline:3px solid #ffffff55;outline-offset:-9px;border-radius:30px;box-shadow:0 10px 40px #00000066;padding:clamp(14px,2.4vh,28px) clamp(14px,3vw,40px);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.3vh,14px);text-align:center;transition:background .4s}
+  display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:clamp(4px,1.1vh,12px);text-align:center;transition:background .4s}
 .top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
 .chip{background:var(--green);color:var(--gold2);font-weight:800;font-size:clamp(16px,3vh,28px);letter-spacing:.08em;border-radius:999px;padding:.25em 1em;box-shadow:inset 0 0 0 2px var(--gold)}
 .meta{color:var(--muted);font-size:clamp(13px,2.2vh,20px);font-weight:700}
 .note{min-height:1.4em;font-size:clamp(13px,2.2vh,20px);font-weight:800;color:#7a4a00;background:#ffe9a6;border-radius:999px;padding:.2em 1em;visibility:hidden}
 .note.show{visibility:visible}
-.time{font-variant-numeric:tabular-nums;font-weight:900;color:var(--green);line-height:1;letter-spacing:-.02em;font-size:min(22vw,15vh);text-shadow:0 3px 0 var(--gold),0 6px 12px #0f4a3333}
+.time{font-variant-numeric:tabular-nums;font-weight:900;color:var(--green);line-height:1;letter-spacing:-.02em;font-size:min(22vw,14vh);text-shadow:0 3px 0 var(--gold),0 6px 12px #0f4a3333}
 .bar{width:min(100%,820px);height:clamp(10px,1.6vh,16px);background:#e6dcbd;border-radius:999px;overflow:hidden;box-shadow:inset 0 1px 3px #0003}
 .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e0a526,var(--gold2));border-radius:999px;transition:width .3s linear}
 .blinds{display:flex;gap:clamp(10px,2.4vw,28px);justify-content:center;flex-wrap:wrap;width:100%}
 .box{flex:1 1 220px;max-width:520px;background:var(--green);border-radius:22px;padding:clamp(8px,1.6vh,18px) 16px;box-shadow:inset 0 0 0 2px var(--gold)}
 .box.ante{background:#ffe27a;max-width:300px;box-shadow:inset 0 0 0 2px #e0a526}
 .box small{display:block;color:var(--gold2);font-weight:800;font-size:clamp(13px,2.2vh,20px)}
-.box b{display:block;color:#fff;font-size:clamp(30px,6.5vh,72px);line-height:1.1;font-variant-numeric:tabular-nums}
+.box b{display:block;color:#fff;font-size:clamp(28px,6vh,68px);line-height:1.1;font-variant-numeric:tabular-nums}
 .box.ante small{color:#7a4a00}
 .box.ante b{color:var(--green2)}
 .breakbox{display:none;font-size:clamp(20px,4.4vh,40px);font-weight:900;color:#9b2f28}
